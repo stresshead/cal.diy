@@ -262,7 +262,7 @@ const nextConfig = (phase: string): NextConfig => {
       const beforeFiles = [
         {
           source: "/",
-          destination: "/budle",
+          destination: "/home.html",
         },
         {
           source: `/(${locales.join("|")})/:path*`,
