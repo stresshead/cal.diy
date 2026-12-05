@@ -261,6 +261,10 @@ const nextConfig = (phase: string): NextConfig => {
       const { orgSlug } = nextJsOrgRewriteConfig;
       const beforeFiles = [
         {
+          source: "/",
+          destination: "/budle",
+        },
+        {
           source: `/(${locales.join("|")})/:path*`,
           destination: "/:path*",
         },
